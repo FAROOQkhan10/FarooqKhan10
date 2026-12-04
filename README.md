@@ -49,7 +49,7 @@ Hey there! 👋 I'm a passionate backend developer who loves crafting robust sof
 <div align="center">
     <h1>📊 Stats</h1>
     <br>
-    <a href="https://github.com/FAROOQkhan10"><img src="https://github-readme-stats.vercel.app/api?username=FAROOQkhan10&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true" title="FAROOQkhan10's GitHub Stats" height="200"/></a>
+    <a href="https://github.com/FAROOQkhan10"><img src="https://github-stats-extended.vercel.app/api?username=FAROOQkhan10&theme=vue-dark&show_icons=true&hide_border=true" height="200" alt="GitHub Stats"/></a>
    
 </div>
 
